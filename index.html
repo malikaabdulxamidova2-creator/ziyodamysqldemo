@@ -1,39 +1,40 @@
 <!DOCTYPE html>
 <html lang="uz">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Fikrlar kundaligi</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="wrapper">
+  <div class="container">
     <header class="header">
-      <div class="badge">✨ Shaxsiy va umumiy qaydlar</div>
       <h1>Fikrlar kundaligi</h1>
-      <p class="subtitle">O'z fikr, tilak va taassurotlaringizni shu yerga yozib qoldiring</p>
+      <p>O'z fikr, tilak va taassurotlaringizni shu yerda yozib qoldiring</p>
     </header>
 
-    <form id="noteForm" class="input-card">
-      <input 
-        type="text" 
-        id="noteInput" 
-        placeholder="Fikringizni yozing..." 
-        maxlength="250" 
-        required 
+    <form id="thoughtForm" class="input-card">
+      <input
+        type="text"
+        id="thoughtInput"
+        placeholder="Fikringizni yozing..."
+        required
         autocomplete="off"
-      >
-      <button type="submit" id="submitBtn">
-        <span>Saqlash</span>
-      </button>
+      />
+      <button type="submit" id="submitBtn">Saqlash</button>
     </form>
 
-    <div class="list-header">
-      <h2>So'nggi fikrlar</h2>
-      <span id="notesCount" class="count-badge">0 ta fikr</span>
-    </div>
-
-    <ul id="notesList" class="notes-list"></ul>
+    <section class="list-section">
+      <div class="list-header">
+        <h2>So'nggi fikrlar</h2>
+        <span id="thoughtCount" class="badge">0 ta fikr</span>
+      </div>
+      <div id="statusMessage" class="status-msg">Yuklanmoqda...</div>
+      <ul id="thoughtsList" class="thoughts-list"></ul>
+    </section>
   </div>
 
   <script src="script.js"></script>
